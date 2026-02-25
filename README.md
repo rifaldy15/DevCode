@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="https://img.shields.io/badge/Next.js_15-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</div>
 
-## Getting Started
+<h1 align="center">DevCode - Platform Belajar Koding Interaktif</h1>
 
-First, run the development server:
+<p align="center">
+  <strong>Tingkatkan skill coding kamu dengan kurikulum yang disusun secara sistematis dan berbasis proyek nyata.</strong>
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<p align="center">
+  <a href="#-fitur-utama">Fitur Utama</a> •
+  <a href="#-teknologi-yang-digunakan">Teknologi</a> •
+  <a href="#-cara-menjalankan-aplikasi-lokal">Instalasi Lokal</a> •
+  <a href="#-kontribusi">Kontribusi</a>
+</p>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Fitur Utama
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+DevCode adalah platform e-learning modern yang dirancang untuk memberikan pengalaman belajar terbaik dari fundamental HTML/CSS hingga Full Stack.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 📚 **Katalog Materi Komprehensif:** Modul belajar mencakup HTML, CSS, JavaScript, React, Next.js, Database SQL, DevOps (Git), CodeIgniter, dan Laravel.
+- 🎮 **Interactive Playground (Baru!):** Kamu tidak cuma membaca teori. Langsung ketik kodemu (HTML/CSS/JS) di editor _built-in_ dan lihat hasilnya _real-time_ di dalam browser!
+- 📊 **Progress Tracking:** Pantau progres penyelesaian setiap bab dan materi belajarmu secara visual.
+- 🚀 **Performa Tinggi:** Dibaca super cepat tanpa jeda karena dirender menggunakan _Static Site Generation_ (SSG) berbasis App Router Next.js 15.
 
-## Learn More
+## 🛠️ Teknologi yang Digunakan
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend Framework:** [Next.js 15](https://nextjs.org/) (React 18/19, App Router)
+- **Styling UI:** [Tailwind CSS](https://tailwindcss.com/)
+- **Bahasa Utama:** [TypeScript](https://www.typescriptlang.org/)
+- **Ikon Set:** [Lucide React](https://lucide.dev/)
+- **Editor Koding (Playground):** [React Simple Code Editor](https://github.com/satya164/react-simple-code-editor) + PrismJS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Cara Menjalankan Aplikasi Lokal
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Jika kamu ingin menjalankan atau memodifikasi platform DevCode secara lokal di komputermu, ikuti langkah berikut:
 
-## Deploy on Vercel
+### Prasyarat
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Node.js](https://nodejs.org/) (versi 18.17.0 ke atas direkomendasikan)
+- Menguasai dasar-dasar perintah terminal
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Langkah Pemasangan
+
+1. **Clone repositori ini**  
+   Buka terminal/Command Prompt dan jalankan:
+
+   ```bash
+   git clone https://github.com/rifaldy15/DevCode.git
+   cd DevCode
+   ```
+
+2. **Instal dependensi**  
+   Tunggu hingga proses instalasi npm _package_ selesai.
+
+   ```bash
+   npm install
+   ```
+
+3. **Jalankan _development server_**  
+   Ini akan mengaktifkan _Hot Module Replacement_ agar setiap perubahan kode langsung otomatis termuat ulang.
+
+   ```bash
+   npm run dev
+   ```
+
+4. Buka **[http://localhost:3000](http://localhost:3000)** di peramban web (browser) favoritmu untuk melihat hasilnya.
+
+---
+
+## 🤝 Kontribusi
+
+Aplikasi ini bersifat _open-source!_ Kamu sangat bebas untuk melakukan **fork** repositori ini dan menambahkan fitur, perbaikan _typo_ di materi pembelajaran, ataupun menambah materi baru!
+
+Untuk mempermudah:
+
+1. Buat _branch_ baru khusus kodemu: `git checkout -b fitur-kerenku`
+2. Kirim perbaikan (commit): `git commit -m 'feat: nambah modul python'`
+3. Dan _Push_ kodemu: `git push origin fitur-kerenku`
+4. Terakhir, buka **Pull Request** ke repositori asli.
+
+---
+
+<div align="center">
+Dibuat dengan ❤️ oleh <a href="https://github.com/rifaldy15">Rifaldy15</a>
+</div>
