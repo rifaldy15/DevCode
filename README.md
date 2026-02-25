@@ -26,6 +26,39 @@ DevCode adalah platform e-learning modern yang dirancang untuk memberikan pengal
 - 📊 **Progress Tracking:** Pantau progres penyelesaian setiap bab dan materi belajarmu secara visual.
 - 🚀 **Performa Tinggi:** Dibaca super cepat tanpa jeda karena dirender menggunakan _Static Site Generation_ (SSG) berbasis App Router Next.js 15.
 
+## 🏗️ Gambaran Sistem Arsitektur
+
+Berikut adalah gambaran ringkas bagaimana komponen-komponen di DevCode berinteraksi satu sama lain (dirender langsung oleh GitHub!):
+
+```mermaid
+graph TD
+    User([👨‍💻 Pengguna]) --> |"Akses Web"| Browser[Browser Web]
+
+    subgraph Frontend [Next.js App Router (React)]
+        Browser --> |"Route /materi"| MateriHub[Materi Hub & Kurikulum]
+        Browser --> |"Route /playground"| Playground[Coding Playground]
+
+        MateriHub --> |"Baca"| Modul[Halaman Modul .tsx]
+        Modul --> |"Menampilkan"| CodePreview[Code Snippet & Editor]
+
+        Playground --> |"Input Kode"| SimpleEditor[React Simple Code Editor]
+        SimpleEditor --> |"Live Reload"| IframePreview[Iframe Sandbox Preview]
+    end
+
+    subgraph Data Layer [Local Data Source]
+        Modul -.-> |"Metadata"| MateriIndex[(materiIndex.ts)]
+        Playground -.-> |"Tantangan"| ChallengeIndex[(challengesIndex.ts)]
+    end
+
+    classDef nextjs fill:#000,stroke:#fff,stroke-width:2px,color:#fff;
+    classDef react fill:#61DAFB,stroke:#333,stroke-width:2px,color:#000;
+    classDef data fill:#f97316,stroke:#333,stroke-width:2px,color:#fff;
+
+    class Frontend nextjs;
+    class SimpleEditor,IframePreview react;
+    class MateriIndex,ChallengeIndex data;
+```
+
 ## 🛠️ Teknologi yang Digunakan
 
 - **Frontend Framework:** [Next.js 15](https://nextjs.org/) (React 18/19, App Router)
