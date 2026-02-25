@@ -19,9 +19,13 @@
 
 ## 📸 Cuplikan Aplikasi
 
-<!-- TODO: Silakan ambil screenshot aplikasi yang sedang berjalan (localhost:3000) dan simpan sebagai 'demo.png' di folder 'public/' lalu hapus komentar ini. -->
 <div align="center">
-  <img src="/demo.png" alt="Cuplikan Sistem DevCode" width="80%" />
+  <img src="demo.png" alt="Cuplikan Sistem DevCode" width="80%" />
+</div>
+<br />
+<div align="center">
+  <img src="demo1.png" alt="Materi DevCode" width="49%" />
+  <img src="demo2.png" alt="Playground DevCode" width="49%" />
 </div>
 
 ## ✨ Fitur Utama
