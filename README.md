@@ -17,6 +17,13 @@
   <a href="#-kontribusi">Kontribusi</a>
 </p>
 
+## 📸 Cuplikan Aplikasi
+
+<!-- TODO: Silakan ambil screenshot aplikasi yang sedang berjalan (localhost:3000) dan simpan sebagai 'demo.png' di folder 'public/' lalu hapus komentar ini. -->
+<div align="center">
+  <img src="/demo.png" alt="Cuplikan Sistem DevCode" width="80%" />
+</div>
+
 ## ✨ Fitur Utama
 
 DevCode adalah platform e-learning modern yang dirancang untuk memberikan pengalaman belajar terbaik dari fundamental HTML/CSS hingga Full Stack.
@@ -45,9 +52,9 @@ graph TD
         SimpleEditor --> |"Live Reload"| IframePreview[Iframe Sandbox Preview]
     end
 
-    subgraph Data Layer [Local Data Source]
-        Modul -.-> |"Metadata"| MateriIndex[(materiIndex.ts)]
-        Playground -.-> |"Tantangan"| ChallengeIndex[(challengesIndex.ts)]
+    subgraph DataLayer ["Local Data Source"]
+        Modul -.-> |"Metadata"| MateriIndex[("materiIndex.ts")]
+        Playground -.-> |"Tantangan"| ChallengeIndex[("challengesIndex.ts")]
     end
 
     classDef nextjs fill:#000,stroke:#fff,stroke-width:2px,color:#fff;
