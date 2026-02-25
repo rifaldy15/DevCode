@@ -34,7 +34,7 @@ Berikut adalah gambaran ringkas bagaimana komponen-komponen di DevCode berintera
 graph TD
     User([👨‍💻 Pengguna]) --> |"Akses Web"| Browser[Browser Web]
 
-    subgraph Frontend [Next.js App Router (React)]
+    subgraph Frontend ["Next.js App Router (React)"]
         Browser --> |"Route /materi"| MateriHub[Materi Hub & Kurikulum]
         Browser --> |"Route /playground"| Playground[Coding Playground]
 
