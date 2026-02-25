@@ -12,7 +12,7 @@ export const metadata = {
 export default function MateriIndexPage() {
   return (
     <>
-      <main className="flex-1 bg-[#f4f7f6] py-10">
+      <main className="flex-1 bg-[#f4f7f6] dark:bg-slate-950 py-10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           <CatalogGrid tracks={MATERI_INDEX} />
         </div>

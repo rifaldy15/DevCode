@@ -56,21 +56,23 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
     return (
       <IconComponent
         size={16}
-        className={isActive ? "text-[#f96302]" : "text-slate-500"}
+        className={
+          isActive ? "text-[#f96302]" : "text-slate-500 dark:text-slate-400"
+        }
       />
     );
   };
 
   const SidebarContent = (
-    <div className="flex flex-col h-full bg-[#fcfcfc] border-r border-gray-100">
+    <div className="flex flex-col h-full bg-[#fcfcfc] dark:bg-slate-900 border-r border-gray-100 dark:border-slate-800">
       {/* HEADER PROGRESS */}
       <div className="p-6 pb-2 pt-8 flex items-center justify-between">
         <div className="w-full">
-          <h4 className="text-xs font-bold text-slate-400 tracking-wider mb-4 uppercase">
+          <h4 className="text-xs font-bold text-slate-400 dark:text-slate-500 tracking-wider mb-4 uppercase">
             Course Progress
           </h4>
           <div className="flex justify-between items-end mb-2">
-            <span className="font-bold text-slate-800 text-lg">
+            <span className="font-bold text-slate-800 dark:text-slate-200 text-lg">
               {currentTrack.title} Dasar
             </span>
             <span className="text-[#f96302] font-bold text-sm tracking-wide">
@@ -78,7 +80,7 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
             </span>
           </div>
           {/* Progress Bar */}
-          <div className="w-full bg-slate-200 h-2 rounded-full overflow-hidden flex">
+          <div className="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden flex">
             <div
               className="bg-[#f96302] h-full rounded-full transition-all duration-1000 ease-out"
               style={{ width: `${progressPercent}%` }}></div>
@@ -92,7 +94,7 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
       </div>
 
       <div className="flex-1 overflow-y-auto p-4 flex flex-col mt-4">
-        <h4 className="text-xs font-bold text-slate-400 tracking-wider mb-4 uppercase px-2">
+        <h4 className="text-xs font-bold text-slate-400 dark:text-slate-500 tracking-wider mb-4 uppercase px-2">
           {currentTrack.id} FUNDAMENTALS
         </h4>
 
@@ -113,10 +115,10 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
                 className={cn(
                   "flex items-center justify-between px-4 py-3 rounded-[20px] transition-all duration-200 font-medium text-sm group",
                   isActive
-                    ? "bg-[#ffecd6] text-[#f96302]"
+                    ? "bg-[#ffecd6] dark:bg-orange-500/20 text-[#f96302] dark:text-orange-400"
                     : isLocked
-                      ? "text-slate-400 cursor-not-allowed opacity-60"
-                      : "text-slate-600 hover:bg-slate-100",
+                      ? "text-slate-400 dark:text-slate-600 cursor-not-allowed opacity-60"
+                      : "text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800",
                 )}>
                 <div className="flex items-center gap-3">
                   {isLocked ? (
@@ -133,8 +135,8 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
                     size={14}
                     className={
                       isActive
-                        ? "text-[#f96302]"
-                        : "text-slate-400 opacity-0 group-hover:opacity-100"
+                        ? "text-[#f96302] dark:text-orange-400"
+                        : "text-slate-400 dark:text-slate-600 opacity-0 group-hover:opacity-100"
                     }
                   />
                 )}
@@ -156,7 +158,7 @@ export function MateriSidebar({ isOpen, onClose }: MateriSidebarProps) {
       )}
       <aside
         className={cn(
-          "fixed top-[72px] md:top-20 bottom-0 left-0 z-50 w-[280px] md:w-72 transform transition-transform duration-300 ease-in-out md:translate-x-0 border-r border-slate-100",
+          "fixed top-[72px] md:top-20 bottom-0 left-0 z-50 w-[280px] md:w-72 transform transition-transform duration-300 ease-in-out md:translate-x-0 border-r border-slate-100 dark:border-slate-800",
           isOpen ? "translate-x-0" : "-translate-x-full",
         )}>
         {SidebarContent}

@@ -57,7 +57,7 @@ const ROADMAP_STEPS = [
 
 export function RoadmapSection() {
   return (
-    <section id="roadmap" className="py-24 bg-white relative">
+    <section id="roadmap" className="py-24 bg-white dark:bg-slate-950 relative">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Kurikulum"
@@ -68,7 +68,7 @@ export function RoadmapSection() {
 
         <div className="relative">
           {/* Vertical Line */}
-          <div className="absolute left-8 md:left-1/2 top-4 bottom-4 w-1 bg-gray-100 -translate-x-1/2 rounded-full" />
+          <div className="absolute left-8 md:left-1/2 top-4 bottom-4 w-1 bg-gray-100 dark:bg-slate-800 -translate-x-1/2 rounded-full" />
 
           <div className="flex flex-col gap-12 relative z-10">
             {ROADMAP_STEPS.map((step, idx) => {
@@ -81,8 +81,8 @@ export function RoadmapSection() {
                   <div
                     className={`hidden md:block w-1/2 ${isEven ? "text-right pr-12" : "order-last pl-12"}`}>
                     {isEven && (
-                      <div className="bg-white border hover:border-primary/50 transition-colors p-6 rounded-2xl shadow-sm hover:shadow-md ml-auto max-w-sm">
-                        <h3 className="text-xl font-bold text-dark mb-3">
+                      <div className="bg-white dark:bg-slate-900 border dark:border-slate-800 hover:border-primary/50 transition-colors p-6 rounded-2xl shadow-sm hover:shadow-md ml-auto max-w-sm">
+                        <h3 className="text-xl font-bold text-dark dark:text-white mb-3">
                           {step.title}
                         </h3>
                         <p className="text-gray-500 text-sm leading-relaxed mb-4">
@@ -92,7 +92,7 @@ export function RoadmapSection() {
                           {step.techs.map((t) => (
                             <span
                               key={t}
-                              className="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs rounded-md font-semibold">
+                              className="px-2.5 py-1 bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 text-xs rounded-md font-semibold">
                               {t}
                             </span>
                           ))}
@@ -102,7 +102,7 @@ export function RoadmapSection() {
                   </div>
 
                   {/* Center Node */}
-                  <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center shadow-sm group-hover:border-primary group-hover:scale-110 transition-all z-20">
+                  <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 bg-white dark:bg-slate-900 border-4 border-gray-100 dark:border-slate-800 rounded-full flex items-center justify-center shadow-sm group-hover:border-primary dark:group-hover:border-primary group-hover:scale-110 transition-all z-20">
                     {step.icon}
                   </div>
 
@@ -112,8 +112,8 @@ export function RoadmapSection() {
                     {/* Mobile Card OR Right Column Desktop Card */}
                     {(!isEven || true) && ( // Always show on mobile, hide on desktop if even
                       <div
-                        className={`bg-white border hover:border-primary/50 transition-colors p-6 rounded-2xl shadow-sm hover:shadow-md max-w-sm ${isEven ? "md:hidden" : ""}`}>
-                        <h3 className="text-xl font-bold text-dark mb-3">
+                        className={`bg-white dark:bg-slate-900 border dark:border-slate-800 hover:border-primary/50 transition-colors p-6 rounded-2xl shadow-sm hover:shadow-md max-w-sm ${isEven ? "md:hidden" : ""}`}>
+                        <h3 className="text-xl font-bold text-dark dark:text-white mb-3">
                           {step.title}
                         </h3>
                         <p className="text-gray-500 text-sm leading-relaxed mb-4">
@@ -123,7 +123,7 @@ export function RoadmapSection() {
                           {step.techs.map((t) => (
                             <span
                               key={t}
-                              className="px-2.5 py-1 bg-gray-100 text-gray-700 text-xs rounded-md font-semibold">
+                              className="px-2.5 py-1 bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 text-xs rounded-md font-semibold">
                               {t}
                             </span>
                           ))}

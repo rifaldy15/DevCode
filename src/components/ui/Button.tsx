@@ -10,11 +10,13 @@ const buttonVariants = cva(
       variant: {
         default:
           "bg-primary text-white hover:bg-primary-hover shadow-hover hover:scale-[1.03] active:scale-[0.98]",
-        secondary: "bg-primary-light text-primary hover:bg-orange-100",
+        secondary:
+          "bg-primary-light text-primary hover:bg-orange-100 dark:bg-primary/20 dark:text-primary-light dark:hover:bg-primary/30",
         outline:
-          "border border-primary text-primary bg-transparent hover:bg-primary hover:text-white",
-        ghost: "hover:bg-primary-light hover:text-primary text-gray-700",
-        link: "text-primary underline-offset-4 hover:underline",
+          "border border-primary text-primary bg-transparent hover:bg-primary hover:text-white dark:border-primary-light dark:text-primary-light dark:hover:bg-primary-light dark:hover:text-dark",
+        ghost:
+          "hover:bg-primary-light hover:text-primary text-gray-700 dark:text-gray-300 dark:hover:bg-slate-800 dark:hover:text-primary-light",
+        link: "text-primary underline-offset-4 hover:underline dark:text-primary-light",
       },
       size: {
         default: "h-10 px-4 py-2",

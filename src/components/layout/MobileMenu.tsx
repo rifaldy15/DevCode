@@ -44,11 +44,11 @@ export function MobileMenu({ isOpen, onClose, links }: MobileMenuProps) {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 25, stiffness: 200 }}
-            className="fixed top-0 right-0 bottom-0 w-[80%] max-w-sm bg-white z-[70] shadow-2xl flex flex-col md:hidden">
+            className="fixed top-0 right-0 bottom-0 w-[80%] max-w-sm bg-white dark:bg-slate-950 z-[70] shadow-2xl flex flex-col md:hidden">
             <div className="flex justify-end p-6">
               <button
                 onClick={onClose}
-                className="p-2 text-gray-500 hover:text-primary bg-gray-100 rounded-full transition-colors">
+                className="p-2 text-gray-500 hover:text-primary bg-gray-100 dark:bg-slate-800 dark:text-gray-400 dark:hover:text-primary rounded-full transition-colors">
                 <X size={24} />
               </button>
             </div>
@@ -64,7 +64,7 @@ export function MobileMenu({ isOpen, onClose, links }: MobileMenuProps) {
                     <Link
                       href={link.href}
                       onClick={onClose}
-                      className="text-xl font-semibold text-dark hover:text-primary transition-colors block py-2 border-b border-gray-100">
+                      className="text-xl font-semibold text-dark dark:text-white hover:text-primary transition-colors block py-2 border-b border-gray-100 dark:border-slate-800">
                       {link.label}
                     </Link>
                   </motion.div>
@@ -72,7 +72,7 @@ export function MobileMenu({ isOpen, onClose, links }: MobileMenuProps) {
               </div>
             </div>
 
-            <div className="p-8 pb-12 bg-gray-50 mt-auto border-t border-gray-100">
+            <div className="p-8 pb-12 bg-gray-50 dark:bg-slate-900 mt-auto border-t border-gray-100 dark:border-slate-800">
               <Button
                 className="w-full rounded-full"
                 size="lg"

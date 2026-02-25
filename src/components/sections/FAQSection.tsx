@@ -42,7 +42,7 @@ export function FAQSection() {
   };
 
   return (
-    <section id="faq" className="py-24 bg-white">
+    <section id="faq" className="py-24 bg-white dark:bg-slate-950">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -61,17 +61,17 @@ export function FAQSection() {
                 <div
                   className={`border rounded-2xl overflow-hidden transition-colors duration-300 ${
                     isOpen
-                      ? "bg-primary-light/30 border-primary/20"
-                      : "bg-white border-gray-200 hover:border-primary/50"
+                      ? "bg-primary-light/30 dark:bg-slate-900 border-primary/20 dark:border-primary/30"
+                      : "bg-white dark:bg-slate-950 border-gray-200 dark:border-slate-800 hover:border-primary/50 dark:hover:border-primary/40"
                   }`}>
                   <button
                     className="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none"
                     onClick={() => toggleFAQ(index)}>
-                    <span className="font-semibold text-lg text-dark">
+                    <span className="font-semibold text-lg text-dark dark:text-gray-100">
                       {faq.question}
                     </span>
                     <div
-                      className={`shrink-0 ml-4 p-1 rounded-full ${isOpen ? "bg-primary text-white" : "bg-gray-100 text-gray-500"}`}>
+                      className={`shrink-0 ml-4 p-1 rounded-full ${isOpen ? "bg-primary text-white" : "bg-gray-100 dark:bg-slate-800 text-gray-500 dark:text-gray-400"}`}>
                       {isOpen ? <Minus size={20} /> : <Plus size={20} />}
                     </div>
                   </button>
@@ -80,7 +80,7 @@ export function FAQSection() {
                     className={`overflow-hidden transition-all duration-300 ease-in-out ${
                       isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
                     }`}>
-                    <p className="px-6 pb-6 text-gray-500 leading-relaxed md:pr-12">
+                    <p className="px-6 pb-6 text-gray-500 dark:text-gray-400 leading-relaxed md:pr-12">
                       {faq.answer}
                     </p>
                   </div>

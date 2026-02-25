@@ -34,12 +34,12 @@ export function SectionHeading({
         </Badge>
       )}
 
-      <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-dark leading-tight tracking-tight max-w-3xl">
+      <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-dark dark:text-white leading-tight tracking-tight max-w-3xl">
         {title}
       </h2>
 
       {description && (
-        <p className="text-lg md:text-xl text-gray-500 max-w-2xl leading-relaxed">
+        <p className="text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl leading-relaxed">
           {description}
         </p>
       )}

@@ -69,9 +69,9 @@ export function CodePlayground({ challenge }: CodePlaygroundProps) {
   );
 
   return (
-    <div className="flex flex-col lg:flex-row h-full min-h-[600px] border border-gray-200 rounded-xl overflow-hidden shadow-sm bg-white">
+    <div className="flex flex-col lg:flex-row h-full min-h-[600px] border border-gray-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm bg-white dark:bg-slate-900">
       {/* LEFT PANEL: Editor */}
-      <div className="w-full lg:w-1/2 flex flex-col border-r border-gray-200">
+      <div className="w-full lg:w-1/2 flex flex-col border-r border-gray-200 dark:border-slate-800">
         {/* Editor Tabs & Actions */}
         <div className="flex items-center justify-between bg-slate-900 px-4 py-2 border-b border-slate-700">
           <div className="flex space-x-2">
@@ -101,7 +101,7 @@ export function CodePlayground({ challenge }: CodePlaygroundProps) {
         </div>
 
         {/* Editor Area */}
-        <div className="flex-grow bg-[#011627] overflow-y-auto relative">
+        <div className="grow bg-[#011627] overflow-y-auto relative">
           <div className="absolute top-0 left-0 w-full h-full">
             {activeTab === "html" && (
               <Editor
@@ -155,20 +155,21 @@ export function CodePlayground({ challenge }: CodePlaygroundProps) {
       </div>
 
       {/* RIGHT PANEL: Preview */}
-      <div className="w-full lg:w-1/2 flex flex-col bg-white">
+      <div className="w-full lg:w-1/2 flex flex-col bg-white dark:bg-slate-900">
         {/* Preview Header */}
-        <div className="flex items-center justify-between bg-gray-50 px-4 py-2 border-b border-gray-200">
-          <div className="flex items-center space-x-2 text-sm font-medium text-gray-600">
-            <Play size={16} className="text-green-500" />
+        <div className="flex items-center justify-between bg-gray-50 dark:bg-slate-800 px-4 py-2 border-b border-gray-200 dark:border-slate-700">
+          <div className="flex items-center space-x-2 text-sm font-medium text-gray-600 dark:text-gray-300">
+            <Play size={16} className="text-green-500 dark:text-green-400" />
             <span>Live Preview</span>
           </div>
-          <div className="text-xs text-gray-400 bg-white px-2 py-1 rounded border border-gray-200">
+          <div className="text-xs text-gray-400 dark:text-gray-500 bg-white dark:bg-slate-900 px-2 py-1 rounded border border-gray-200 dark:border-slate-700">
             Auto-refresh: ON
           </div>
         </div>
 
         {/* Iframe Output */}
-        <div className="flex-grow bg-white relative min-h-[300px]">
+        <div className="grow bg-white dark:bg-slate-900 relative min-h-[300px]">
+          {/* Note: iframe content itself is isolated, so we set bg-white inline generally to ensure preview logic behaves identical to light mode for the actual user code */}
           <iframe
             srcDoc={srcDoc}
             title="Live Preview"

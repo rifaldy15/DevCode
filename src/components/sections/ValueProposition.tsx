@@ -35,7 +35,9 @@ const VALUES = [
 
 export function ValueProposition() {
   return (
-    <section id="value-proposition" className="py-24 bg-gray-100 relative">
+    <section
+      id="value-proposition"
+      className="py-24 bg-gray-100 dark:bg-slate-900/50 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <SectionHeading
@@ -49,14 +51,16 @@ export function ValueProposition() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {VALUES.map((val) => (
             <ScrollReveal key={val.title} delay={val.delay}>
-              <Card className="h-full border-transparent hover:-translate-y-2 group">
+              <Card className="h-full border-transparent hover:-translate-y-2 group dark:bg-slate-800/50">
                 <CardHeader className="gap-4">
                   <div
                     className={`w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform ${val.bgColor}`}>
                     {val.icon}
                   </div>
-                  <CardTitle className="text-xl mt-2">{val.title}</CardTitle>
-                  <CardDescription className="text-base text-gray-500 leading-relaxed">
+                  <CardTitle className="text-xl mt-2 dark:text-gray-100">
+                    {val.title}
+                  </CardTitle>
+                  <CardDescription className="text-base text-gray-500 dark:text-gray-400 leading-relaxed">
                     {val.description}
                   </CardDescription>
                 </CardHeader>

@@ -57,7 +57,7 @@ export function CatalogGrid({ tracks }: CatalogGridProps) {
             <input
               type="text"
               placeholder="Cari topik belajar (HTML, React, Laravel...)"
-              className="w-full pl-12 pr-4 py-4 rounded-full border-none shadow-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-4 focus:ring-orange-300 transition-shadow text-lg"
+              className="w-full pl-12 pr-4 py-4 rounded-full border border-orange-500/20 shadow-sm bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-4 focus:ring-orange-300 dark:focus:ring-orange-500/30 transition-shadow text-lg"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -74,7 +74,7 @@ export function CatalogGrid({ tracks }: CatalogGridProps) {
             className={`px-6 py-2.5 rounded-full text-sm font-semibold transition-all whitespace-nowrap shadow-sm ${
               activeCategory === category
                 ? "bg-[#f96302] text-white shadow-md shadow-orange-500/20"
-                : "bg-white text-slate-600 hover:bg-slate-50 border border-slate-100"
+                : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-100 dark:border-slate-800"
             }`}>
             {category}
           </button>
@@ -89,14 +89,14 @@ export function CatalogGrid({ tracks }: CatalogGridProps) {
           ))}
         </div>
       ) : (
-        <div className="text-center py-20 bg-white rounded-3xl border border-gray-100 shadow-sm">
-          <div className="text-gray-400 mb-4 flex justify-center">
+        <div className="text-center py-20 bg-white dark:bg-slate-900 rounded-3xl border border-gray-100 dark:border-slate-800 shadow-sm">
+          <div className="text-gray-400 dark:text-gray-600 mb-4 flex justify-center">
             <Search size={48} />
           </div>
-          <h3 className="text-xl font-bold text-gray-700 mb-2">
+          <h3 className="text-xl font-bold text-gray-700 dark:text-gray-200 mb-2">
             Pencarian Tidak Ditemukan
           </h3>
-          <p className="text-gray-500">
+          <p className="text-gray-500 dark:text-gray-400">
             Materi dengan kata kunci "{searchQuery}" tidak tersedia di kategori{" "}
             {activeCategory}.
           </p>
@@ -105,7 +105,7 @@ export function CatalogGrid({ tracks }: CatalogGridProps) {
               setSearchQuery("");
               setActiveCategory("Semua");
             }}
-            className="mt-6 px-6 py-2 bg-orange-100 text-[#f96302] font-semibold rounded-full hover:bg-orange-200 transition-colors">
+            className="mt-6 px-6 py-2 bg-orange-100 dark:bg-orange-900/30 text-[#f96302] dark:text-orange-400 font-semibold rounded-full hover:bg-orange-200 dark:hover:bg-orange-800/40 transition-colors">
             Reset Pencarian
           </button>
         </div>

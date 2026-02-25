@@ -7,10 +7,10 @@ import { ScrollReveal } from "../ui/ScrollReveal";
 
 export function CTASection() {
   return (
-    <section className="py-24 bg-white relative">
+    <section className="py-24 bg-white dark:bg-slate-950 relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
-          <div className="relative rounded-[2.5rem] bg-dark overflow-hidden shadow-2xl">
+          <div className="relative rounded-[2.5rem] bg-dark dark:bg-slate-900 overflow-hidden shadow-2xl dark:border dark:border-slate-800">
             {/* Background Decor */}
             <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-primary rounded-full blur-[120px] opacity-30 -translate-y-1/2 translate-x-1/3" />
             <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-blue-500 rounded-full blur-[100px] opacity-20 translate-y-1/3 -translate-x-1/3" />
@@ -34,7 +34,7 @@ export function CTASection() {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="rounded-full text-lg px-8 py-6 h-auto w-full sm:w-auto border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white hover:border-gray-500 bg-transparent">
+                  className="rounded-full text-lg px-8 py-6 h-auto w-full sm:w-auto border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white hover:border-gray-500 bg-transparent dark:border-slate-700 dark:hover:bg-slate-800">
                   Konsultasi Gratis
                   <ArrowRight size={20} className="ml-2" />
                 </Button>

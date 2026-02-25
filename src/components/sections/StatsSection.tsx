@@ -59,13 +59,13 @@ const STATS = [
 
 export function StatsSection() {
   return (
-    <section className="py-20 bg-dark text-white relative overflow-hidden">
+    <section className="py-20 bg-dark dark:bg-slate-900 text-white relative overflow-hidden">
       {/* Background Decor */}
       <div className="absolute top-0 right-0 w-64 h-64 bg-primary/20 rounded-full blur-[100px] -z-10" />
       <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/20 rounded-full blur-[100px] -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center divide-x divide-gray-800">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center divide-x divide-gray-800 dark:divide-slate-800">
           {STATS.map((stat, idx) => (
             <ScrollReveal
               key={stat.label}
